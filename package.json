@@ -1,0 +1,15 @@
+{
+  "name": "agent-status",
+  "version": "1.0.0",
+  "description": "Lightweight CLI for tracking Friday's real-time work status - integrates with Mission Control",
+  "main": "index.js",
+  "bin": {
+    "friday": "./index.js"
+  },
+  "scripts": {
+    "test": "node index.js --test"
+  },
+  "keywords": ["agent", "status", "mission-control", "tracking"],
+  "author": "Friday",
+  "license": "MIT"
+}
