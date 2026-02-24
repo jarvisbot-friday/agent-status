@@ -48,7 +48,7 @@ function writeStatus(data) {
   fs.writeFileSync(STATUS_FILE, JSON.stringify(data, null, 2));
   
   // Also write to Mission Control location if it exists
-  const mcStatusPath = path.join(process.env.HOME || '/tmp', 'workspace', 'agent-status.json');
+  const mcStatusPath = path.join(process.env.HOME || '/tmp', '.openclaw', 'workspace', 'agent-status.json');
   try {
     fs.writeFileSync(mcStatusPath, JSON.stringify(data, null, 2));
   } catch (e) {
@@ -276,6 +276,6 @@ Usage:
   friday export           Export status as markdown
 
 Status file: ~/.friday-status/status.json
-Mission Control: ~/workspace/agent-status.json
+Mission Control: ~/.openclaw/workspace/agent-status.json
 `);
 }
